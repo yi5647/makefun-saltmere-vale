@@ -4,7 +4,8 @@
 // sees the same screenshots and source outline a player would.
 // The game itself is one canvas valley: village, windmill, lake, stone
 // circle, farm and lighthouse, crossed on foot or by market cart while
-// gathering five star shards before dusk.
+// gathering five star shards before dusk. Screenshots are real
+// renders of game/index.html at its ?shot= staging points.
 // Local check: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 // Play locally: node serve.ts  (then open http://localhost:8080)
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
